@@ -1,0 +1,21 @@
+{
+  "name": "송연주T 수학 · 학생 포털",
+  "short_name": "송연주T 포털",
+  "description": "송연주T 수학 학생용 포털 — 수업·교재, 과제·오답, 출석·성적, 보강·상담",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./portal.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "profile.jpg",
+      "sizes": "640x640",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
