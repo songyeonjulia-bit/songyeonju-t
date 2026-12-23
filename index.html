@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>송연주T | 수학 강사</title>
+<meta name="description" content="개념의 흐름부터 실전 문제풀이까지, 연주T의 수학 수업 안내입니다. 교재 · 수업 · 관리시스템 · 컨텐츠.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="author" content="송연주T">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="송연주T">
+<meta property="og:title" content="송연주T | 수학 강사">
+<meta property="og:description" content="개념의 흐름부터 실전 문제풀이까지, 연주T의 수학 수업 안내입니다.">
+<meta property="og:url" content="https://songyeonjulia-bit.github.io/songyeonju-t/">
+<meta property="og:image" content="https://songyeonjulia-bit.github.io/songyeonju-t/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="송연주T 수학 강사 프로필">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="송연주T | 수학 강사">
+<meta name="twitter:description" content="개념의 흐름부터 실전 문제풀이까지, 연주T의 수학 수업 안내입니다.">
+<meta name="twitter:image" content="https://songyeonjulia-bit.github.io/songyeonju-t/og-image.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%23FFFFFF' text-anchor='middle'%3EYJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<style>
+:root{
+  --white:#FFFFFF;
+  --bg-soft:#F8FAFC;
+  --ink:#0F172A;
+  --ink-2:#1E293B;
+  --body:#475569;
+  --muted:#64748B;
+  --muted-2:#94A3B8;
+  --line:#E2E8F0;
+  --line-soft:#EEF2F7;
+  --blue:#2563EB;
+  --blue-dark:#1D4ED8;
+  --blue-soft:#EFF6FF;
+  --blue-line:#DBEAFE;
+  --blue-line-2:#BFDBFE;
+  --kakao:#FEE500;
+  --radius:20px;
+  --shadow:0 1px 2px rgba(15,23,42,.03), 0 8px 22px rgba(15,23,42,.04);
+  --shadow-hover:0 2px 4px rgba(15,23,42,.05), 0 14px 30px rgba(15,23,42,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR",sans-serif;
+  background:var(--white);
+  color:var(--ink);
+  line-height:1.65;
+  letter-spacing:-.01em;
+  word-break:keep-all;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  min-height:100vh;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul,ol{list-style:none}
+::selection{background:var(--blue-line);color:var(--ink)}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px 48px}
+
+/* ── Hero ─────────────────────────────── */
+.hero{padding:34px 0 0}
+.hero-card{
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(37,99,235,.06) 0%, rgba(37,99,235,0) 46%) no-repeat,
+    var(--white);
+  border:1px solid var(--line);
+  border-radius:26px;
+  box-shadow:var(--shadow);
+  padding:32px 22px 24px;
+  text-align:center;
+}
+.avatar{
+  width:122px;height:122px;
+  margin:0 auto 16px;
+  border-radius:50%;
+  background:var(--blue-soft);
+  border:1px solid var(--blue-line);
+  padding:4px;
+  overflow:hidden;
+  box-shadow:0 10px 24px rgba(37,99,235,.12);
+}
+.avatar img{
+  width:100%;height:100%;
+  object-fit:cover;
+  object-position:50% 22%;
+  border-radius:50%;
+  background:#E9EEF8;
+}
+.hero-label{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:13px;font-weight:700;letter-spacing:.02em;
+  color:var(--blue);
+}
+.hero-label::before{
+  content:"";width:6px;height:6px;border-radius:50%;background:var(--blue);
+}
+h1{
+  margin-top:4px;
+  font-size:32px;font-weight:800;letter-spacing:-.035em;line-height:1.22;
+  color:var(--ink);
+}
+.badges{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:7px;
+  margin:14px 0 0;
+}
+.badge{
+  display:inline-flex;align-items:center;
+  padding:6px 12px;
+  border-radius:999px;
+  background:var(--bg-soft);
+  border:1px solid var(--line);
+  font-size:12.5px;font-weight:700;color:#334155;
+  line-height:1.3;
+}
+.badge.is-blue{background:var(--blue-soft);border-color:var(--blue-line);color:var(--blue-dark)}
+.hero-intro{
+  margin:16px auto 0;
+  max-width:360px;
+  font-size:15px;color:var(--body);line-height:1.68;
+}
+.cta{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  width:100%;min-height:54px;
+  margin-top:22px;
+  padding:14px 18px;
+  border-radius:16px;
+  background:var(--ink);
+  color:#fff;
+  font-size:15.5px;font-weight:700;letter-spacing:-.02em;
+  box-shadow:0 8px 20px rgba(15,23,42,.18);
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.cta:hover{transform:translateY(-2px);background:var(--ink-2);box-shadow:0 12px 26px rgba(15,23,42,.24)}
+.cta:active{transform:translateY(0) scale(.985)}
+.cta:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.cta svg{flex:none}
+
+/* ── Quick nav (sticky) ───────────────── */
+.quicknav{
+  position:sticky;top:0;z-index:20;
+  margin:16px -20px 0;
+  padding:10px 20px;
+  background:rgba(255,255,255,.94);
+  -webkit-backdrop-filter:saturate(1.4) blur(10px);
+  backdrop-filter:saturate(1.4) blur(10px);
+  border-bottom:1px solid var(--line-soft);
+}
+.quicknav ul{display:flex;gap:8px}
+.quicknav li{flex:1;min-width:0}
+.quicknav a{
+  display:block;
+  padding:9px 4px;
+  border-radius:999px;
+  background:var(--bg-soft);
+  border:1px solid var(--line);
+  color:#334155;
+  font-size:13px;font-weight:700;letter-spacing:-.02em;
+  text-align:center;white-space:nowrap;
+  line-height:1.3;
+  transition:background .16s ease, border-color .16s ease, color .16s ease;
+  -webkit-tap-highlight-color:transparent;
+}
+.quicknav a:hover,.quicknav a:focus-visible{
+  background:var(--blue-soft);border-color:var(--blue-line-2);color:var(--blue-dark);
+  outline:none;
+}
+
+/* ── Sections ─────────────────────────── */
+.section{padding:38px 0 0;scroll-margin-top:62px}
+.sec-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11.5px;font-weight:800;letter-spacing:.14em;
+  color:var(--blue);
+}
+.sec-eyebrow::after{content:"";width:26px;height:1px;background:#CBD5E1}
+.sec-title{
+  margin-top:5px;
+  font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.3;
+  color:var(--ink);
+}
+.sec-lead{
+  margin-top:6px;
+  font-size:14px;color:var(--muted);line-height:1.62;
+}
+.sec-head{margin-bottom:14px}
+
+.card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);border-color:var(--blue-line)}
+.card h3{font-size:16px;font-weight:700;letter-spacing:-.02em;line-height:1.4;color:var(--ink)}
+.card p{font-size:13.5px;color:var(--body);line-height:1.62}
+
+.icon-box{
+  flex:none;width:42px;height:42px;border-radius:13px;
+  background:var(--blue-soft);border:1px solid var(--blue-line);
+  display:flex;align-items:center;justify-content:center;color:var(--blue);
+}
+
+/* ── 01 Textbook ──────────────────────── */
+.book-list{display:grid;gap:12px}
+.book{
+  display:flex;gap:15px;align-items:flex-start;
+  padding:18px 18px 17px;
+}
+/* 교재 표지·세부명 확정 시: .book-cover 안에 <img src="..." alt="..."> 로 교체 */
+.book-cover{
+  flex:none;position:relative;
+  width:58px;height:78px;
+  border-radius:6px 11px 11px 6px;
+  background:linear-gradient(150deg,#EFF6FF 0%,#DBEAFE 100%);
+  border:1px solid var(--blue-line-2);
+  color:var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 10px rgba(37,99,235,.10);
+}
+.book-cover::before{
+  content:"";position:absolute;left:7px;top:0;bottom:0;width:2px;
+  background:rgba(37,99,235,.18);
+}
+.book-cover.is-mid{background:linear-gradient(150deg,#F1F5FF 0%,#C7DBFE 100%)}
+.book-cover.is-deep{background:linear-gradient(150deg,#E0ECFF 0%,#BFDBFE 100%)}
+.book-body{flex:1;min-width:0}
+.book-tag{
+  display:inline-block;
+  padding:3px 8px;border-radius:6px;
+  background:var(--blue-soft);border:1px solid var(--blue-line);
+  color:var(--blue-dark);
+  font-size:11px;font-weight:800;letter-spacing:.02em;line-height:1.35;
+}
+.book h3{margin-top:7px}
+.book p{margin-top:5px}
+
+/* ── 02 Lecture ───────────────────────── */
+.lecture-card{padding:20px 18px 10px}
+.lecture-head{
+  display:flex;align-items:center;gap:12px;
+  padding-bottom:15px;border-bottom:1px solid var(--line-soft);
+}
+.lecture-org{font-size:17px;font-weight:800;letter-spacing:-.025em;line-height:1.35;color:var(--ink)}
+.lecture-sub{margin-top:1px;font-size:13px;font-weight:600;color:var(--blue-dark)}
+.lecture-desc{margin-top:14px;font-size:13.5px;color:var(--body);line-height:1.62}
+.steps{position:relative;margin-top:6px;padding:4px 0 2px}
+.steps::before{
+  content:"";position:absolute;left:16px;top:30px;bottom:30px;width:2px;
+  background:linear-gradient(180deg,#BFDBFE 0%,#E2E8F0 100%);
+}
+.step{position:relative;display:flex;gap:13px;padding:11px 0}
+.step-num{
+  flex:none;position:relative;z-index:1;
+  width:34px;height:34px;border-radius:50%;
+  background:var(--blue-soft);border:1px solid var(--blue-line-2);
+  box-shadow:0 0 0 4px var(--white);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.01em;
+}
+.step-body{padding-top:5px;flex:1;min-width:0}
+.step h3{font-size:15.5px}
+.step p{margin-top:3px}
+
+/* ── 03 Management ────────────────────── */
+.mgmt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mgmt{padding:16px 15px 15px;border-radius:18px}
+.mgmt .icon-box{width:36px;height:36px;border-radius:11px}
+.mgmt h3{margin-top:10px;font-size:14.5px;line-height:1.36}
+.mgmt p{margin-top:5px;font-size:12.5px;line-height:1.56}
+.mgmt a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
+/* ── 04 Contents (deep charcoal panel) ── */
+.contents-panel{
+  position:relative;overflow:hidden;
+  border-radius:24px;
+  padding:20px 20px 8px;
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(37,99,235,.30) 0%, rgba(37,99,235,0) 56%) no-repeat,
+    var(--ink);
+  color:#F8FAFC;
+  box-shadow:0 14px 30px rgba(15,23,42,.18);
+}
+.panel-badge{
+  display:inline-block;
+  padding:5px 11px;border-radius:999px;
+  background:rgba(37,99,235,.22);
+  border:1px solid rgba(96,165,250,.34);
+  color:#BFDBFE;
+  font-size:11.5px;font-weight:700;letter-spacing:.01em;line-height:1.4;
+}
+.contents-list{margin-top:6px}
+.contents-item{
+  display:flex;gap:13px;align-items:flex-start;
+  padding:15px 0;
+  border-top:1px solid rgba(148,163,184,.16);
+}
+.contents-item:first-child{border-top:none}
+.panel-icon{
+  flex:none;width:38px;height:38px;border-radius:12px;
+  background:rgba(37,99,235,.20);
+  border:1px solid rgba(96,165,250,.30);
+  display:flex;align-items:center;justify-content:center;
+  color:#93C5FD;
+}
+.contents-item h3{font-size:15px;font-weight:700;letter-spacing:-.02em;color:#F8FAFC;line-height:1.4}
+.contents-item p{margin-top:3px;font-size:13px;color:#94A3B8;line-height:1.6}
+.contents-item:last-child{padding-bottom:17px}
+
+/* ── Footer ───────────────────────────── */
+.footer{
+  margin-top:40px;padding:22px 0 8px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  font-size:12.5px;color:var(--muted);line-height:1.7;
+}
+.footer strong{color:#334155;font-weight:700}
+.footer-link{
+  display:inline-block;margin-top:6px;
+  font-size:12px;font-weight:600;color:var(--blue);
+  letter-spacing:0;word-break:normal;
+  border-bottom:1px solid var(--blue-line-2);
+  transition:color .16s ease, border-color .16s ease;
+}
+.footer-link:hover{color:var(--blue-dark);border-color:var(--blue)}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .card,.cta,.quicknav a,.footer-link{transition:none}
+}
+@media (max-width:360px){
+  .hero-card{padding:26px 16px 20px}
+  h1{font-size:28px}
+  .quicknav a{font-size:12px}
+  .mgmt-grid{gap:8px}
+  .mgmt{padding:14px 12px 13px}
+  .mgmt p{font-size:12px}
+  .book{padding:15px 14px}
+  .book-cover{width:50px;height:68px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-card">
+      <div class="avatar">
+        <img src="profile.jpg" alt="송연주T 프로필 사진" width="122" height="122" fetchpriority="high">
+      </div>
+      <div class="hero-label">수학 강사</div>
+      <h1>송연주T</h1>
+
+      <div class="badges">
+        <span class="badge is-blue">고1 · 고2 수학</span>
+        <span class="badge">러셀 광주학원</span>
+      </div>
+
+      <p class="hero-intro">개념의 흐름부터 실전 문제풀이까지, 연주T의 수학 수업 안내입니다.</p>
+
+      <a class="cta" href="https://pf.kakao.com/_wxbAkX/chat" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 1:1 문의하기 (새 창)">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3C6.48 3 2 6.54 2 10.9c0 2.78 1.87 5.22 4.68 6.63-.2.72-.73 2.62-.84 3.03-.13.5.19.49.4.35.16-.11 2.6-1.77 3.65-2.49.68.1 1.38.15 2.11.15 5.52 0 10-3.54 10-7.9S17.52 3 12 3Z" fill="#FEE500"/>
+        </svg>
+        카카오톡 1:1 문의하기
+      </a>
+    </div>
+  </header>
+
+  <!-- Quick nav -->
+  <nav class="quicknav" aria-label="페이지 바로 가기">
+    <ul>
+      <li><a href="#textbook">교재</a></li>
+      <li><a href="#lecture">수업</a></li>
+      <li><a href="#management">관리시스템</a></li>
+      <li><a href="#contents">컨텐츠</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- 01 Textbook -->
+    <section class="section" id="textbook" aria-labelledby="s-textbook">
+      <div class="sec-head">
+        <div class="sec-eyebrow">01 TEXTBOOK</div>
+        <h2 class="sec-title" id="s-textbook">교재</h2>
+        <p class="sec-lead">개념을 잡고, 유형을 다지고, 약점을 메우는 세 단계 교재 구성입니다.</p>
+      </div>
+
+      <div class="book-list">
+
+        <article class="card book">
+          <div class="book-cover" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/>
+              <path d="M8.5 8.5h6M8.5 12h4"/>
+            </svg>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">주교재</span>
+            <h3>개념의 본질을 정리한 주교재</h3>
+            <p>공식의 이유와 개념 사이의 흐름을 따라가며 단원의 뼈대를 세우는 수업 주교재입니다.</p>
+          </div>
+        </article>
+
+        <article class="card book">
+          <div class="book-cover is-mid" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 20h4L19 9l-4-4L4 16z"/>
+              <path d="M13.5 6.5l4 4"/>
+              <path d="M4 20v-4"/>
+            </svg>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">워크북</span>
+            <h3>내신·수능 기출 선별 워크북</h3>
+            <p>배운 개념을 문제에 바로 적용해 보도록, 내신과 수능의 핵심 유형을 골라 배열한 워크북입니다.</p>
+          </div>
+        </article>
+
+        <article class="card book">
+          <div class="book-cover is-deep" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="8"/>
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/>
+            </svg>
+          </div>
+          <div class="book-body">
+            <span class="book-tag">클리닉</span>
+            <h3>취약 유형 보완 클리닉 자료</h3>
+            <p>오답에서 드러난 빈틈을 유형별로 채워, 흔들리는 단원을 확실히 다지는 보완 자료입니다.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 02 Lecture -->
+    <section class="section" id="lecture" aria-labelledby="s-lecture">
+      <div class="sec-head">
+        <div class="sec-eyebrow">02 LECTURE</div>
+        <h2 class="sec-title" id="s-lecture">수업</h2>
+        <p class="sec-lead">개념 구조화부터 실전 풀이까지, 3단계 흐름으로 이어지는 수업입니다.</p>
+      </div>
+
+      <div class="card lecture-card">
+        <div class="lecture-head">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9.5L12 4l9 5.5"/>
+              <path d="M5 11v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/>
+              <path d="M9.5 19v-4.5h5V19"/>
+            </svg>
+          </div>
+          <div>
+            <div class="lecture-org">러셀 광주학원</div>
+            <div class="lecture-sub">고1 · 고2 수학</div>
+          </div>
+        </div>
+
+        <p class="lecture-desc">고1 · 고2 수학을 중심으로, 개념을 구조로 정리하고 대표 유형을 거쳐 실전 풀이 전략까지 완성하는 흐름입니다.</p>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div class="step-body">
+              <h3>개념 구조화</h3>
+              <p>단원의 개념을 서로 연결해 하나의 구조로 정리하고, 공식의 이유를 설명할 수 있게 만듭니다.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div class="step-body">
+              <h3>핵심 유형 적용</h3>
+              <p>개념이 문제로 바뀌는 방식을 대표 유형으로 익히고, 풀이의 방향을 스스로 잡게 합니다.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div class="step-body">
+              <h3>실전 풀이 전략</h3>
+              <p>시간 배분과 문제 선택 기준까지 함께 잡아, 시험장에서 흔들리지 않는 풀이를 만듭니다.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 Management -->
+    <section class="section" id="management" aria-labelledby="s-management">
+      <div class="sec-head">
+        <div class="sec-eyebrow">03 MANAGEMENT</div>
+        <h2 class="sec-title" id="s-management">관리시스템</h2>
+        <p class="sec-lead">수업 이후까지 이어지는 관리로 학습의 빈틈을 줄입니다.</p>
+      </div>
+
+      <div class="mgmt-grid">
+
+        <article class="card mgmt">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="16" rx="3"/>
+              <path d="M8 3v4M16 3v4M3 10h18"/>
+              <path d="M9 15l2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>주간 점검 &amp; 피드백</h3>
+          <p>매주 학습 상태와 과제·오답을 점검하고, 다음 주 학습 방향을 피드백합니다.</p>
+        </article>
+
+        <article class="card mgmt">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v7A2.5 2.5 0 0 1 17.5 15H10l-4.5 4v-4A2.5 2.5 0 0 1 4 12.5z"/>
+              <path d="M9 8.5h6M9 11.5h3.5"/>
+            </svg>
+          </div>
+          <h3>1:1 질의응답</h3>
+          <p>수업 내용이나 문제에서 막힌 부분을 1:1로 질문하고 답을 받습니다.</p>
+        </article>
+
+        <article class="card mgmt">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="3"/>
+              <path d="M10 9.5l5 2.5-5 2.5z"/>
+            </svg>
+          </div>
+          <h3>결석 보강 &amp; 자료</h3>
+          <p>학원 보강 영상과 데스크 자료를 안내해, 놓친 수업을 따라올 수 있습니다.</p>
+        </article>
+
+        <article class="card mgmt">
+          <div class="icon-box" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/>
+            </svg>
+          </div>
+          <h3>대면 · 전화 상담</h3>
+          <p>카카오톡 채널 <a href="https://pf.kakao.com/_wxbAkX/chat" target="_blank" rel="noopener noreferrer">songyju</a>로 원하는 일시를 남겨 주시면 상담을 잡아 드립니다.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 04 Contents -->
+    <section class="section" id="contents" aria-labelledby="s-contents">
+      <div class="sec-head">
+        <div class="sec-eyebrow">04 CONTENTS</div>
+        <h2 class="sec-title" id="s-contents">컨텐츠</h2>
+        <p class="sec-lead">수업 흐름에 맞춰 준비·제공되는 학습 콘텐츠입니다.</p>
+      </div>
+
+      <div class="contents-panel">
+        <span class="panel-badge">연주T 수강생 전용 자료</span>
+
+        <ul class="contents-list">
+          <li class="contents-item">
+            <div class="panel-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13.5" r="7.5"/>
+                <path d="M12 10v3.5l2.5 2M9.5 2.5h5"/>
+              </svg>
+            </div>
+            <div>
+              <h3>실전 모의 점검</h3>
+              <p>실전과 같은 시간 제한 속에서 풀이 감각과 시간 배분을 점검하는 모의 문항입니다.</p>
+            </div>
+          </li>
+          <li class="contents-item">
+            <div class="panel-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="3" width="14" height="18" rx="2.5"/>
+                <path d="M9 8h6M9 12h6M9 16h3"/>
+              </svg>
+            </div>
+            <div>
+              <h3>기출 분석 노트</h3>
+              <p>단원별·학교별 출제 흐름과 반복되는 유형을 정리한 기출 분석 노트입니다.</p>
+            </div>
+          </li>
+          <li class="contents-item">
+            <div class="panel-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3.5h12v17l-6-4-6 4z"/>
+                <path d="M9 8.5h6M9 12h4"/>
+              </svg>
+            </div>
+            <div>
+              <h3>단원별 핵심 요약</h3>
+              <p>시험 직전 한 장으로 훑어보는 단원별 핵심 요약 정리입니다.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <strong>송연주T</strong> · 수업 및 상담 문의는 카카오톡 채널로 남겨 주세요.</p>
+    <a class="footer-link" href="https://pf.kakao.com/_wxbAkX/chat" target="_blank" rel="noopener noreferrer">pf.kakao.com/_wxbAkX</a>
+  </footer>
+
+</div>
+</body>
+</html>
