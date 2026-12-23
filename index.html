@@ -110,6 +110,21 @@ h1{
   font-size:32px;font-weight:800;letter-spacing:-.035em;line-height:1.22;
   color:var(--ink);
 }
+/* ── Slogan ───────────────────────────── */
+.hero-slogan{margin-top:12px}
+.slogan-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:5px 11px 5px 10px;border-radius:999px;
+  background:var(--blue-soft);border:1px solid var(--blue-line);
+  color:var(--blue);
+  font-size:10.5px;font-weight:800;letter-spacing:.14em;line-height:1.2;
+}
+.slogan-badge svg{width:8px;height:8px;flex:none;fill:currentColor}
+.slogan-line{
+  margin-top:8px;
+  font-size:18px;font-weight:800;letter-spacing:-.035em;line-height:1.35;
+  color:var(--ink);
+}
 .badges{
   display:flex;flex-wrap:wrap;justify-content:center;gap:7px;
   margin:14px 0 0;
@@ -343,6 +358,7 @@ h1{
 @media (max-width:360px){
   .hero-card{padding:26px 16px 20px}
   h1{font-size:28px}
+  .slogan-line{font-size:16px}
   .quicknav a{font-size:12px}
   .mgmt-grid{gap:8px}
   .mgmt{padding:14px 12px 13px}
@@ -363,6 +379,14 @@ h1{
       </div>
       <div class="hero-label">수학 강사</div>
       <h1>송연주T</h1>
+
+      <div class="hero-slogan">
+        <span class="slogan-badge">
+          <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.2 1v8L8.8 5z"/></svg>
+          PLAY THE MATH
+        </span>
+        <p class="slogan-line">멈춰 있던 수학, Press Play.</p>
+      </div>
 
       <div class="badges">
         <span class="badge is-blue">고1 · 고2 수학</span>
